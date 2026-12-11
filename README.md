@@ -3,9 +3,9 @@
 > I turn gibberish into web apps, outsmart stubborn terminals,\
 > but can't fix a washing machine despite what my grandma thinks.
 
-I'm a Full Stack Web Developer at [Altuofianco](https://altuofianco.it).\
+I'm a **Full Stack Web Developer** at [Altuofianco](https://altuofianco.it).\
 I maintain [Omakasui](https://omakasui.org), [JAAMD](https://jaamd.org) and [GDRCD](https://gdrcd.org).\
-I'm currently studying for the LPIC-1 certification.
+I'm currently studying for the _LPIC-1 certification_.
 
 Browse [my website](https://lucapattocchio.dev) to get more info.
 
